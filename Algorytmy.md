@@ -1,3 +1,4 @@
+# Algorytmy
 1. [Quicksort](https://github.com/wesolowskidawid/algorithms/wiki/Quicksort)
 2. [Cykl Eulera](https://github.com/wesolowskidawid/algorithms/wiki/Cykl-Eulera)
 3. [Drzewa BST](https://github.com/wesolowskidawid/algorithms/wiki/BST-Trees)
@@ -7,4 +8,5 @@
 7. [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/wiki/Dijkstra's-Algorithm)
 8. [Kopce dwumianowe](https://github.com/wesolowskidawid/algorithms/wiki/Binomial-Heap)
 9. [Minimax](https://github.com/wesolowskidawid/algorithms/wiki/Minimax)
+10. [Minimalne drzewo spinające - Kruskal](https://github.com/wesolowskidawid/algorithms/wiki/Minimalne-drzewo-spinaj%C4%85ce-%E2%80%90-Kruskal)
 10. [Reszta zagadnień (TO DO)](https://github.com/wesolowskidawid/algorithms/wiki/Reszta-zagadnień-(TO-DO))
